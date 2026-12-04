@@ -1,7 +1,7 @@
 url: https://longbridge.com/quote/00700.HK?source_app=longbridge
-status: up
-code: 200
-responseTime: 1033
-lastUpdated: 2026-12-03T22:30:24.758Z
+status: down
+code: 429
+responseTime: 347
+lastUpdated: 2026-12-04T11:44:19.047Z
 startTime: 2026-01-13T23:13:02.072Z
 generator: Upptime <https://github.com/upptime/upptime>
